@@ -1,16 +1,59 @@
-<!DOCTYPE html>
-<html lang="en" class="pico-background-slate-950">
+<!doctype html>
+<html lang="en" class="focus-within:scroll-smooth">
   <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="color-scheme" content="dark" />
-    <title>Portfolio | Andrew Jacobs</title>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-    <!-- Stylesheets -->
-    <link
-      rel="stylesheet"
-      href="https://cdn.jsdelivr.net/npm/@picocss/pico@2/css/pico.slate.min.css"
+    <!-- Primary SEO -->
+    <title>Andrew Jacobs | Web & Digital Experience Designer</title>
+    <meta
+      name="description"
+      content="Portfolio of Andrew Jacobs—digital experience designer, creative developer, adjunct professor, and Fortune 500 marketing leader based in Frederick, MD."
     />
+    <meta name="author" content="Andrew Jacobs" />
+    <link rel="canonical" href="https://yourusername.github.io/your-repo/" />
+
+    <!-- Open Graph / LinkedIn / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:url"
+      content="https://yourusername.github.io/your-repo/"
+    />
+    <meta property="og:site_name" content="Andrew Jacobs Portfolio" />
+    <meta
+      property="og:title"
+      content="Andrew Jacobs | Web & Digital Experience Designer"
+    />
+    <meta
+      property="og:description"
+      content="Digital experience designer, creative developer, and marketer in Frederick, MD. Bringing Fortune 500 marketing leadership and hands-on UI/UX design."
+    />
+    <!-- Must be an absolute URL (1200x630px recommended) -->
+    <meta
+      property="og:image"
+      content="https://yourusername.github.io/your-repo/images/og-preview.png"
+    />
+    <meta
+      property="og:image:alt"
+      content="Andrew Jacobs - Web & Digital Experience Designer Portfolio"
+    />
+
+    <!-- Twitter / X Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="Andrew Jacobs | Web & Digital Experience Designer"
+    />
+    <meta
+      name="twitter:description"
+      content="Digital experience designer, creative developer, and marketer in Frederick, MD."
+    />
+    <meta
+      name="twitter:image"
+      content="https://yourusername.github.io/your-repo/images/og-preview.png"
+    />
+
+    <!-- Font Awesome -->
     <link
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
@@ -18,675 +61,1003 @@
       crossorigin="anonymous"
       referrerpolicy="no-referrer"
     />
+
+    <!-- Google Fonts: Roboto Flex -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
+      href="https://fonts.googleapis.com/css2?family=Roboto+Flex:opsz,wght,XOPQ,XTRA,YOPQ,YTDE,YTFI,YTLC,YTUC@8..144,100..1000,96,468,79,-203,738,514,712&display=swap"
       rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/fancybox/3.5.7/jquery.fancybox.min.css"
     />
-    <link rel="stylesheet" href="port_styles.css" />
+
+    <!-- Tailwind CSS CDN -->
+    <link rel="preconnect" href="https://cdn.tailwindcss.com" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['"Roboto Flex"', "sans-serif"],
+            },
+            keyframes: {
+              marquee: {
+                "0%": { transform: "translateX(0%)" },
+                "100%": { transform: "translateX(-50%)" },
+              },
+            },
+            animation: {
+              marquee: "marquee 32s linear infinite",
+            },
+          },
+        },
+      };
+    </script>
   </head>
 
-  <body>
-    <!-- Header -->
-    <header class="container">
-      <nav>
-        <ul>
-          <li>
-            <a
-              href="https://www.linkedin.com/in/andrew-jacobs-nyc/"
-              class="contrast"
-              target="_blank"
-              ><i class="fa-brands fa-linkedin fa-2xl"></i
-            ></a>
-          </li>
-          <li>
-            <a
-              href="https://docs.google.com/document/d/11wv9zjf2zz9KrCie3kCCxFgvlC9KGefz/edit?usp=sharing&ouid=107926880826035583432&rtpof=true&sd=true"
-              class="contrast"
-              data-tooltip="My Resume"
-              data-placement="bottom"
-              target="_blank"
-              ><i class="fa-solid fa-file fa-2xl"></i
-            ></a>
-          </li>
-        </ul>
-      </nav>
-      <hgroup>
-        <h1>Portfolio</h1>
-        <p>
-          Hi, I'm AJ. I'm a creative developer, product designer, and marketing
-          director.
-        </p>
-      </hgroup>
+  <body
+    class="bg-slate-50 text-slate-900 font-sans antialiased selection:bg-indigo-600 selection:text-white"
+  >
+    <!-- Sticky Glassmorphic Header -->
+    <header
+      class="sticky top-0 z-50 bg-slate-50/80 backdrop-blur-md border-b border-slate-200/80"
+    >
+      <div
+        class="max-w-5xl mx-auto px-5 sm:px-6 h-16 flex items-center justify-between"
+      >
+        <a href="#" class="font-bold tracking-tight text-lg text-slate-900">
+          AJ <span class="text-slate-400 font-normal mx-1">|</span> Portfolio
+        </a>
 
-      <blockquote>To design is to plan.</blockquote>
-      <p>
-        Companies aren’t hiring designers anymore. They’re hiring business
-        <strong>problems solvers who can design.</strong> With a a background in
-        research, psychology, and art, I bring strategic and creative value to
-        projects and teams across various disciplines.
-      </p>
-      <p>
-        I think of myself as a utility player who can add to web projects,
-        marketing campaigns, and digital product design. I’m also someone who
-        loves connecting teams, systems, and processes.
-      </p>
-      <ul>
-        <li>
-          I want to better understand what my partners need to be successful.
-        </li>
-        <li>
-          I want to learn about your business to be a real thought partner.
-        </li>
-
-        <li>
-          I want to connect teams in the organization that don't talk to one
-          another.
-        </li>
-      </ul>
-
-      <article class="profile">
-        <img src="images/aj.jpeg" alt="headshot" class="pic" />
-        <p>
-          Andrew (AJ) Jacobs <br />
-          Digital Design | Web | User Experience <br />
-          <span
-            class="email"
-            data-tooltip="Email me!"
-            data-placement="bottom"
-          ></span>
-        </p>
-      </article>
+        <nav class="flex items-center gap-4 sm:gap-5">
+          <a
+            href="#work"
+            class="hidden sm:inline-block text-sm font-medium text-slate-600 hover:text-slate-900 transition"
+          >
+            Work
+          </a>
+          <a
+            href="#skills"
+            class="hidden sm:inline-block text-sm font-medium text-slate-600 hover:text-slate-900 transition"
+          >
+            Capabilities
+          </a>
+          <a
+            href="#about"
+            class="hidden sm:inline-block text-sm font-medium text-slate-600 hover:text-slate-900 transition"
+          >
+            About
+          </a>
+          <div class="h-4 w-px bg-slate-300 hidden sm:block"></div>
+          <a
+            href="https://www.linkedin.com/in/andrew-jacobs-nyc/"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="LinkedIn"
+            class="text-slate-600 hover:text-indigo-600 transition text-lg p-1"
+          >
+            <i class="fa-brands fa-linkedin"></i>
+          </a>
+          <a
+            href="https://docs.google.com/document/d/10VdUw8lg8ZExYg1i6XHS4ZeNs0cVR6uT/edit?usp=sharing&ouid=107926880826035583432&rtpof=true&sd=true"
+            target="_blank"
+            rel="noopener noreferrer"
+            title="My Resume"
+            aria-label="My Resume"
+            class="inline-flex items-center gap-1.5 text-xs font-semibold bg-white border border-slate-200/90 hover:border-slate-300 text-slate-700 px-3.5 py-2 sm:py-1.5 rounded-full shadow-sm transition"
+          >
+            <i class="fa-solid fa-file text-indigo-600"></i>
+            <span>Resume</span>
+          </a>
+        </nav>
+      </div>
     </header>
 
-    <!-- Main Content -->
-    <main class="container">
-      <p>
-        Here is a sampling of design and creative work I've done over the past
-        decade or so.
-      </p>
-      <!-- UX Section -->
-      <section id="ux">
-        <hgroup>
-          <h2>User Experience &amp; Web Design</h2>
-          <p>A selection of projects from BMW, Steinway, AmTrust, and more.</p>
-        </hgroup>
-        <p>
-          While I handle a variety of other projects, user experience and web
-          design are where I can really use my talents to help companies design
-          meaninful experiences.
-        </p>
-        <article class="featured">
-          <h3>Featured Project</h3>
-          <h4>AmTrust Finanical Redesign</h4>
-          <p>
-            <a href="https://amtrustfinancial.com/" target="_blank"
-              >amtrustfinancial.com</a
+    <main class="max-w-5xl mx-auto px-5 sm:px-6 divide-y divide-slate-200/80">
+      <!-- Hero Section -->
+      <section id="hero" class="py-14 sm:py-20 md:py-28">
+        <div class="grid md:grid-cols-12 gap-10 lg:gap-12 items-center">
+          <!-- Left Column: Copy & CTAs -->
+          <div class="md:col-span-7">
+            <!-- Status Badge -->
+            <div
+              class="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-emerald-50 border border-emerald-200/80 text-emerald-800 text-xs sm:text-sm font-medium mb-6 sm:mb-8"
             >
-            <br />
-          </p>
+              <span class="relative flex h-2.5 w-2.5">
+                <span
+                  class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"
+                ></span>
+                <span
+                  class="relative inline-flex rounded-full h-2.5 w-2.5 bg-emerald-500"
+                ></span>
+              </span>
+              Open for Work
+            </div>
 
-          <p>
-            My role:
-            <span class="pill">UX</span><span class="pill">UI</span
-            ><span class="pill">IA</span><span class="pill">Design</span>
-          </p>
-          <hr />
-          <details>
-            <summary class="contrast">Summary</summary>
-            <p>
-              In 2023, AmTrust Financial’s CEO tasked my team with redesigning
-              the corporate website to enhance user experience and streamline
-              information delivery. A cross-functional team collaborated closely
-              with the executive team to revamp the site’s information
-              architecture, content structure, and overall usability. As the
-              Head of Creative, my responsibilities included leading the
-              creative direction, ensuring cohesive visual design, and aligning
-              the website’s aesthetics with the brand’s identity.
-            </p>
-          </details>
-          <hr />
-          <details open>
-            <summary>Results</summary>
-            <p>
-              The redesign of the AmTrust Financial website yielded significant
-              positive results across various metrics:
-            </p>
-            <ul>
-              <li>
-                11.9% increase in NPS score, positioning AmTrust Financial as
-                the leader in its competitive set.
-              </li>
-              <li>
-                12.4% increase in website sessions year-over-year (YOY),
-                indicating higher user engagement.
-              </li>
-              <li>
-                13 million total video views, a remarkable achievement given
-                that no video program existed prior to the redesign.
-              </li>
-              <li>
-                23% increase in organic SEO traffic YOY, demonstrating better
-                search engine visibility.
-              </li>
-            </ul>
-          </details>
-        </article>
-        <h3>Selected Projects</h3>
+            <h1
+              class="text-[2.15rem] sm:text-5xl lg:text-[3.35rem] font-light tracking-tight text-slate-800 leading-[1.14] mb-8 text-balance"
+            >
+              <strong class="font-bold text-slate-950">Andrew Jacobs</strong> is
+              an experience designer, creative developer, and marketer in
+              Frederick, MD.
+            </h1>
 
-        <div class="grid">
-          <div>
-            <a
-              href="images/ux/3.P72_DirectoryProfile_activefield_V9.jpg"
-              data-fancybox="gallery"
-              data-caption="Directory Profile - Active Field"
+            <div
+              class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 sm:gap-4"
             >
-              <img
-                src="images/ux/3.P72_DirectoryProfile_activefield_V9.jpg"
-                alt="Directory Profile Active Field"
+              <a
+                href="#contact"
+                class="w-full sm:w-auto inline-flex items-center justify-center px-6 py-3.5 rounded-full bg-slate-900 text-white font-medium text-sm hover:bg-indigo-600 transition-colors shadow-sm"
+              >
+                Let's Connect
+                <i class="fa-solid fa-arrow-right ml-2 text-xs"></i>
+              </a>
+              <a
+                href="#work"
+                class="w-full sm:w-auto inline-flex items-center justify-center px-6 py-3.5 rounded-full bg-white text-slate-700 border border-slate-200/90 font-medium text-sm hover:bg-slate-100 transition-colors shadow-sm"
+              >
+                View Selected Work
+              </a>
+            </div>
+          </div>
+
+          <!-- Right Column: Clean Auto-Cycling Screenshots -->
+          <div class="md:col-span-5 relative mt-4 md:mt-0">
+            <!-- Soft Ambient Glow -->
+            <div
+              class="absolute -inset-3 bg-gradient-to-tr from-indigo-100/80 via-slate-100 to-emerald-50/70 rounded-3xl blur-xl -z-10"
+            ></div>
+
+            <!-- Screenshot Frame (Homogeneous border & shadow-sm) -->
+            <div
+              class="rounded-2xl border border-slate-200/90 bg-white shadow-sm overflow-hidden"
+            >
+              <!-- <img
+                src="images/steinway-brand-overview.jpg"
+                alt="Steinway & Sons Global Website"
+                class="hero-slide absolute inset-0 w-full h-full object-cover object-top transition-opacity duration-700 opacity-0"
               />
-            </a>
-          </div>
-          <div>
-            <a
-              href="images/ux/720-959_L1_Brand Overview_5.1.jpg"
-              data-fancybox="gallery"
-              data-caption="Brand Overview"
-            >
               <img
-                src="images/ux/720-959_L1_Brand Overview_5.1.jpg"
-                alt="Brand Overview"
+                src="images/amtrust-redesign.png"
+                alt="AmTrust Financial Redesign"
+                class="hero-slide absolute inset-0 w-full h-full object-cover object-top transition-opacity duration-700 opacity-100"
               />
-            </a>
-          </div>
-          <div>
-            <a
-              href="images/ux/720-959_L1_Home_4.2.jpg"
-              data-fancybox="gallery"
-              data-caption="Home Screen"
-            >
-              <img src="images/ux/720-959_L1_Home_4.2.jpg" alt="Home Screen" />
-            </a>
-          </div>
-          <div>
-            <a
-              href="images/ux/BMW-Battery-Comp-2.jpg"
-              data-fancybox="gallery"
-              data-caption="BMW Battery Comp"
-            >
               <img
-                src="images/ux/BMW-Battery-Comp-2.jpg"
-                alt="BMW Battery Comp"
-              />
-            </a>
-          </div>
-          <div>
-            <a
-              href="images/ux/BMW-Battery-Comp.jpg"
-              data-fancybox="gallery"
-              data-caption="BMW Battery Comp"
-            >
-              <img
-                src="images/ux/BMW-Battery-Comp.jpg"
-                alt="BMW Battery Comp"
-              />
-            </a>
-          </div>
-          <div>
-            <a
-              href="images/ux/Dealer Learn More - Desktop.jpg"
-              data-fancybox="gallery"
-              data-caption="Dealer Learn More"
-            >
-              <img
-                src="images/ux/Dealer Learn More - Desktop.jpg"
-                alt="Dealer Learn More"
-              />
-            </a>
-          </div>
-          <div>
-            <a
-              href="images/ux/Dealer Service - Desktop.jpg"
-              data-fancybox="gallery"
-              data-caption="Dealer Service"
-            >
-              <img
-                src="images/ux/Dealer Service - Desktop.jpg"
-                alt="Dealer Service"
-              />
-            </a>
-          </div>
-          <div>
-            <a
-              href="images/ux/Header.png"
-              data-fancybox="gallery"
-              data-caption="Header Image"
-            >
-              <img src="images/ux/Header.png" alt="Header Image" />
-            </a>
-          </div>
-          <div>
-            <a
-              href="images/ux/Marvel-Desktop-02.jpg"
-              data-fancybox="gallery"
-              data-caption="Marvel Desktop"
-            >
-              <img src="images/ux/Marvel-Desktop-02.jpg" alt="Marvel Desktop" />
-            </a>
-          </div>
-          <div>
-            <a
-              href="images/ux/MPU-Comp-2.jpg"
-              data-fancybox="gallery"
-              data-caption="MPU Comp"
-            >
-              <img src="images/ux/MPU-Comp-2.jpg" alt="MPU Comp" />
-            </a>
-          </div>
-          <div>
-            <a
-              href="images/ux/MSLL_RR_JanFeb_Landing_Page.jpg"
-              data-fancybox="gallery"
-              data-caption="Landing Page"
-            >
-              <img
-                src="images/ux/MSLL_RR_JanFeb_Landing_Page.jpg"
-                alt="Landing Page"
-              />
-            </a>
-          </div>
-          <div>
-            <a
-              href="images/ux/PerfomanceGuard-LP-Final.png"
-              data-fancybox="gallery"
-              data-caption="Performance Guard LP"
-            >
-              <img
-                src="images/ux/PerfomanceGuard-LP-Final.png"
-                alt="Performance Guard LP"
-              />
-            </a>
-          </div>
-          <div>
-            <a
-              href="images/ux/Purolite_Website2015_0.0_v5_LifeSciences_Nav-Off.jpg"
-              data-fancybox="gallery"
-              data-caption="Purolite Life Sciences"
-            >
-              <img
-                src="images/ux/Purolite_Website2015_0.0_v5_LifeSciences_Nav-Off.jpg"
-                alt="Purolite Life Sciences"
-              />
-            </a>
-          </div>
-          <div>
-            <a
-              href="images/ux/Solheim-Mobile-3.png"
-              data-fancybox="gallery"
-              data-caption="Solheim Mobile"
-            >
-              <img src="images/ux/Solheim-Mobile-3.png" alt="Solheim Mobile" />
-            </a>
-          </div>
-          <div>
-            <a
-              href="images/ux/Spirio_Tutorial.jpg"
-              data-fancybox="gallery"
-              data-caption="Spirio Tutorial"
-            >
-              <img src="images/ux/Spirio_Tutorial.jpg" alt="Spirio Tutorial" />
-            </a>
-          </div>
-          <div>
-            <a
-              href="images/ux/Spirio-Slider-Controls-WF.jpg"
-              data-fancybox="gallery"
-              data-caption="Spirio Slider Controls"
-            >
-              <img
-                src="images/ux/Spirio-Slider-Controls-WF.jpg"
-                alt="Spirio Slider Controls"
-              />
-            </a>
-          </div>
-          <div>
-            <a
-              href="images/ux/v4.png"
-              data-fancybox="gallery"
-              data-caption="Version 4"
-            >
-              <img src="images/ux/v4.png" alt="Version 4" />
-            </a>
+                src="images/mini-dealer-services.jpg"
+                alt="MINI Dealer Services"
+                class="hero-slide absolute inset-0 w-full h-full object-cover object-top transition-opacity duration-700 opacity-0"
+              /> -->
+              <img src="images/Web Design.svg" alt="" />
+            </div>
           </div>
         </div>
       </section>
 
-      <!-- Video Section -->
-      <section id="video">
-        <hgroup>
-          <h2>Video &amp; OTT</h2>
-          <p>A seclection of video content.</p>
-        </hgroup>
-        <div class="video-grid">
-          <article class="video-wrapper">
-            <iframe
-              src="https://www.youtube.com/embed/31qV56qy_ic"
-              title="YouTube video player"
-              allowfullscreen
-            ></iframe>
-          </article>
-          <article class="video-wrapper">
-            <iframe
-              src="https://www.youtube.com/embed/LigbWMPNePg"
-              title="YouTube video player"
-              allowfullscreen
-            ></iframe>
-          </article>
-          <article class="video-wrapper">
-            <iframe
-              src="https://www.youtube.com/embed/T23AnHDeGPU"
-              title="YouTube video player"
-              allowfullscreen
-            ></iframe>
-          </article>
+      <!-- Pitch / Value Prop -->
+      <section id="pitch" class="py-12 sm:py-16 md:py-24">
+        <div
+          class="flex flex-col sm:flex-row items-center gap-6 sm:gap-8 md:gap-12"
+        >
+          <!-- Circular Headshot (Homogeneous shadow-sm) -->
+          <div class="w-full sm:w-auto flex justify-center shrink-0">
+            <img
+              src="images/aj-headshot.jpeg"
+              alt="Andrew Jacobs"
+              class="w-44 h-44 sm:w-36 sm:h-36 rounded-full object-cover object-top border-4 border-white shadow-sm ring-1 ring-slate-200/90"
+            />
+          </div>
+
+          <!-- Full-Width Copy -->
+          <div class="w-full flex-1 space-y-4 sm:space-y-5">
+            <h2
+              class="text-2xl sm:text-3xl font-bold tracking-tight text-slate-950 text-center sm:text-left"
+            >
+              How can I help?
+            </h2>
+            <p
+              class="text-base sm:text-lg md:text-xl text-slate-600 leading-relaxed"
+            >
+              I bring a combination of
+              <span class="text-slate-900 font-medium"
+                >Fortune 500 marketing leadership</span
+              >, hands-on
+              <span class="text-slate-900 font-medium">UI/UX design</span>, and
+              digital product experience. I currently teach web design as an
+              adjunct professor while taking on select contract and freelance
+              projects.
+            </p>
+            <!-- <p class="text-base sm:text-lg text-slate-600 mt-2">
+              More content about what what I do.
+            </p> -->
+            <p
+              class="text-sm sm:text-base md:text-lg text-slate-500 border-l-2 border-indigo-200 pl-4 italic"
+            >
+              Ideally, I'd like to work remotely or hybrid (full or part-time),
+              with respectful and kind humans.
+            </p>
+          </div>
         </div>
       </section>
 
-      <!-- Reports Section -->
-      <section id="reports">
-        <hgroup>
-          <h2>Reports &amp; Infographics</h2>
-          <p>Coming Soon!</p>
-        </hgroup>
+      <!-- Work Section -->
+      <section
+        id="work"
+        class="py-12 sm:py-16 md:py-24 space-y-12 sm:space-y-16"
+      >
+        <div>
+          <h2
+            class="text-2xl sm:text-3xl font-bold tracking-tight text-slate-950"
+          >
+            Work I've Done
+          </h2>
+          <p class="text-base sm:text-lg text-slate-600 mt-2">
+            Here are some selected case studies and screenshots in experience
+            design and front-end development. I'm happy to share more info or
+            strategy decks on a call or in person.
+          </p>
+        </div>
+
+        <!-- Design Projects Sub-section -->
+        <div class="space-y-6 sm:space-y-8">
+          <h3
+            class="text-xs font-bold uppercase tracking-widest text-slate-400"
+          >
+            Design Projects
+          </h3>
+
+          <div class="grid md:grid-cols-2 gap-6 sm:gap-8">
+            <!-- Featured Project Card -->
+            <article
+              class="md:col-span-2 group bg-white rounded-2xl border border-slate-200/90 overflow-hidden shadow-sm hover:shadow-md transition-all grid md:grid-cols-12"
+            >
+              <div
+                class="aspect-square md:aspect-auto md:col-span-7 bg-slate-100 overflow-hidden"
+              >
+                <img
+                  src="images/amtrust-redesign.png"
+                  alt="AmTrust Financial Website Redesign Preview"
+                  class="w-full h-full object-cover object-top aspect-square group-hover:scale-105 transition-transform duration-500"
+                />
+              </div>
+              <div
+                class="md:col-span-5 p-6 sm:p-8 flex flex-col justify-between"
+              >
+                <div>
+                  <span
+                    class="inline-block text-[11px] font-bold uppercase tracking-wider text-indigo-600 mb-2 sm:mb-3"
+                  >
+                    Featured Case Study
+                  </span>
+                  <h4 class="text-xl sm:text-2xl font-bold text-slate-900 mb-3">
+                    AmTrust Financial Redesign
+                  </h4>
+                  <ul class="flex flex-wrap gap-2 mb-4">
+                    <li
+                      class="text-xs font-medium bg-slate-100 text-slate-700 px-2.5 py-1 rounded-md"
+                    >
+                      Design
+                    </li>
+                    <li
+                      class="text-xs font-medium bg-slate-100 text-slate-700 px-2.5 py-1 rounded-md"
+                    >
+                      UX
+                    </li>
+                    <li
+                      class="text-xs font-medium bg-slate-100 text-slate-700 px-2.5 py-1 rounded-md"
+                    >
+                      UI
+                    </li>
+                    <li
+                      class="text-xs font-medium bg-slate-100 text-slate-700 px-2.5 py-1 rounded-md"
+                    >
+                      Content
+                    </li>
+                  </ul>
+                  <p class="text-slate-600 text-sm leading-relaxed mb-4">
+                    AmTrust Financial’s CEO tasked my team with redesigning the
+                    <a
+                      href="https://amtrustfinancial.com/"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="text-indigo-600 font-medium underline underline-offset-4 decoration-indigo-300 hover:text-indigo-700 hover:decoration-indigo-600 transition-colors"
+                      >corporate website</a
+                    >
+                    to enhance user experience and streamline information
+                    delivery.
+                  </p>
+                  <p class="text-slate-600 text-sm leading-relaxed mb-4">
+                    A cross-functional team collaborated closely with the
+                    executive team to revamp the site’s information
+                    architecture, content structure, and overall usability.
+                  </p>
+                  <p class="text-slate-600 text-sm leading-relaxed mb-6">
+                    As the Head of Creative, my responsibilities included
+                    leading the creative direction, ensuring cohesive visual
+                    design, and aligning the website’s aesthetics with the
+                    brand’s identity.
+                  </p>
+                </div>
+                <a
+                  href="#"
+                  class="inline-flex items-center text-sm font-semibold text-indigo-600 hover:text-indigo-700 group/link py-1"
+                >
+                  Learn More
+                  <i
+                    class="fa-solid fa-arrow-right ml-1.5 text-xs group-hover/link:translate-x-1 transition-transform"
+                  ></i>
+                </a>
+              </div>
+            </article>
+
+            <!-- Secondary Design Card 1 -->
+            <article
+              class="group bg-white rounded-2xl border border-slate-200/90 overflow-hidden shadow-sm hover:shadow-md transition-all flex flex-col"
+            >
+              <div class="aspect-[16/10] bg-slate-100 overflow-hidden">
+                <img
+                  src="images/mini-dealer-services.jpg"
+                  alt="MINI Dealer Services Preview"
+                  class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500"
+                />
+              </div>
+              <div class="p-6 flex-1 flex flex-col justify-between">
+                <div>
+                  <h4 class="text-lg sm:text-xl font-bold text-slate-900 mb-2">
+                    MINI Dealer Services
+                  </h4>
+                  <ul class="flex flex-wrap gap-2 mb-3">
+                    <li
+                      class="text-xs font-medium bg-slate-100 text-slate-700 px-2.5 py-1 rounded-md"
+                    >
+                      UX
+                    </li>
+                    <li
+                      class="text-xs font-medium bg-slate-100 text-slate-700 px-2.5 py-1 rounded-md"
+                    >
+                      UI
+                    </li>
+                    <li
+                      class="text-xs font-medium bg-slate-100 text-slate-700 px-2.5 py-1 rounded-md"
+                    >
+                      IA
+                    </li>
+                  </ul>
+                  <p class="text-slate-600 text-sm leading-relaxed mb-6">
+                    MINI needed a way for owners to connect with dealers to
+                    offer service specials, find a dealer, and schedule
+                    appointments. I worked with MINI stakeholders, their
+                    creative agency, and developers to create a
+                    <a
+                      href="https://www.miniusa.com/owners/tools-support/dealer-services/service.html"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="text-indigo-600 font-medium underline underline-offset-4 decoration-indigo-300 hover:text-indigo-700 hover:decoration-indigo-600 transition-colors"
+                      >branded experience</a
+                    >
+                    for page layouts and states.
+                  </p>
+                </div>
+                <a
+                  href="https://www.miniusa.com/owners/tools-support/dealer-services/service.html"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="inline-flex items-center text-sm font-semibold text-indigo-600 hover:text-indigo-700 group/link py-1"
+                >
+                  Learn More
+                  <i
+                    class="fa-solid fa-arrow-right ml-1.5 text-xs group-hover/link:translate-x-1 transition-transform"
+                  ></i>
+                </a>
+              </div>
+            </article>
+
+            <!-- Secondary Design Card 2 -->
+            <article
+              class="group bg-white rounded-2xl border border-slate-200/90 overflow-hidden shadow-sm hover:shadow-md transition-all flex flex-col"
+            >
+              <div class="aspect-[16/10] bg-slate-100 overflow-hidden">
+                <img
+                  src="images/steinway-brand-overview.jpg"
+                  alt="Steinway & Sons Global Website Preview"
+                  class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500"
+                />
+              </div>
+              <div class="p-6 flex-1 flex flex-col justify-between">
+                <div>
+                  <h4 class="text-lg sm:text-xl font-bold text-slate-900 mb-2">
+                    Steinway & Sons Global Website
+                  </h4>
+                  <ul class="flex flex-wrap gap-2 mb-3">
+                    <li
+                      class="text-xs font-medium bg-slate-100 text-slate-700 px-2.5 py-1 rounded-md"
+                    >
+                      UX
+                    </li>
+                    <li
+                      class="text-xs font-medium bg-slate-100 text-slate-700 px-2.5 py-1 rounded-md"
+                    >
+                      UI
+                    </li>
+                  </ul>
+                  <p class="text-slate-600 text-sm leading-relaxed mb-6">
+                    Steinway relaunched its site on Magnolia to prioritize brand
+                    storytelling, artist promotion, and long-term customer
+                    relationships. I worked with Steinway stakeholders and
+                    developers to build out their
+                    <a
+                      href="https://www.steinway.com/"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="text-indigo-600 font-medium underline underline-offset-4 decoration-indigo-300 hover:text-indigo-700 hover:decoration-indigo-600 transition-colors"
+                      >global website</a
+                    >.
+                  </p>
+                </div>
+                <a
+                  href="#"
+                  class="inline-flex items-center text-sm font-semibold text-indigo-600 hover:text-indigo-700 group/link py-1"
+                >
+                  Learn More
+                  <i
+                    class="fa-solid fa-arrow-right ml-1.5 text-xs group-hover/link:translate-x-1 transition-transform"
+                  ></i>
+                </a>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <!-- Web Development Sub-section -->
+        <div class="space-y-6 sm:space-y-8 pt-2 sm:pt-4">
+          <h3
+            class="text-xs font-bold uppercase tracking-widest text-slate-400"
+          >
+            Web Development
+          </h3>
+
+          <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+            <!-- Web Card 1 -->
+            <article
+              class="group bg-white rounded-2xl border border-slate-200/90 overflow-hidden shadow-sm hover:shadow-md transition-all flex flex-col"
+            >
+              <div class="bg-slate-100 overflow-hidden">
+                <img
+                  src="images/clearwater-landscape.png"
+                  alt="Clearwater Landscape & Nursery Website Preview"
+                  class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500"
+                />
+              </div>
+              <div class="p-6 flex-1 flex flex-col justify-between">
+                <div>
+                  <h4 class="font-bold text-slate-900 mb-2">
+                    Clearwater Landscape & Nursery
+                  </h4>
+                </div>
+                <a
+                  href="https://clearwaterlandscape.com/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="inline-flex items-center text-xs font-semibold uppercase tracking-wider text-slate-700 hover:text-indigo-600 transition py-1"
+                >
+                  Visit the Site
+                  <i
+                    class="fa-solid fa-arrow-up-right-from-square ml-1.5 text-[10px]"
+                  ></i>
+                </a>
+              </div>
+            </article>
+
+            <!-- Web Card 2 -->
+            <article
+              class="group bg-white rounded-2xl border border-slate-200/90 overflow-hidden shadow-sm hover:shadow-md transition-all flex flex-col"
+            >
+              <div class="bg-slate-100 overflow-hidden">
+                <img
+                  src="images/asm-research.png"
+                  alt="ASM Research Website Preview"
+                  class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500"
+                />
+              </div>
+              <div class="p-6 flex-1 flex flex-col justify-between">
+                <div>
+                  <h4 class="font-bold text-slate-900 mb-2">ASM Research</h4>
+                </div>
+                <a
+                  href="#"
+                  class="inline-flex items-center text-xs font-semibold uppercase tracking-wider text-slate-700 hover:text-indigo-600 transition py-1"
+                >
+                  Visit the Site
+                  <i
+                    class="fa-solid fa-arrow-up-right-from-square ml-1.5 text-[10px]"
+                  ></i>
+                </a>
+              </div>
+            </article>
+
+            <!-- Web Card 3 -->
+            <article
+              class="group bg-white rounded-2xl border border-slate-200/90 overflow-hidden shadow-sm hover:shadow-md transition-all flex flex-col"
+            >
+              <div class="bg-slate-100 overflow-hidden">
+                <img
+                  src="images/south-mountain-creamery.png"
+                  alt="South Mountain Creamery Website Preview"
+                  class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500"
+                />
+              </div>
+              <div class="p-6 flex-1 flex flex-col justify-between">
+                <div>
+                  <h4 class="font-bold text-slate-900 mb-2">
+                    South Mountain Creamery
+                  </h4>
+                </div>
+                <a
+                  href="https://southmountaincreamery.com/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="inline-flex items-center text-xs font-semibold uppercase tracking-wider text-slate-700 hover:text-indigo-600 transition py-1"
+                >
+                  Visit the Site
+                  <i
+                    class="fa-solid fa-arrow-up-right-from-square ml-1.5 text-[10px]"
+                  ></i>
+                </a>
+              </div>
+            </article>
+
+            <!-- Web Card 4 -->
+            <article
+              class="group bg-white rounded-2xl border border-slate-200/90 overflow-hidden shadow-sm hover:shadow-md transition-all flex flex-col"
+            >
+              <div class="bg-slate-100 overflow-hidden">
+                <img
+                  src="images/georgetown-hill.png"
+                  alt="Georgetown Hill Early School Website Preview"
+                  class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500"
+                />
+              </div>
+              <div class="p-6 flex-1 flex flex-col justify-between">
+                <div>
+                  <h4 class="font-bold text-slate-900 mb-2">
+                    Georgetown Hill Early School
+                  </h4>
+                </div>
+                <a
+                  href="#"
+                  class="inline-flex items-center text-xs font-semibold uppercase tracking-wider text-slate-700 hover:text-indigo-600 transition py-1"
+                >
+                  Visit the Site
+                  <i
+                    class="fa-solid fa-arrow-up-right-from-square ml-1.5 text-[10px]"
+                  ></i>
+                </a>
+              </div>
+            </article>
+
+            <!-- Web Card 5 -->
+            <article
+              class="group bg-white rounded-2xl border border-slate-200/90 overflow-hidden shadow-sm hover:shadow-md transition-all flex flex-col"
+            >
+              <div class="bg-slate-100 overflow-hidden">
+                <img
+                  src="images/maryland-ensemble-theatre.png"
+                  alt="Maryland Ensemble Theatre Website Preview"
+                  class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500"
+                />
+              </div>
+              <div class="p-6 flex-1 flex flex-col justify-between">
+                <div>
+                  <h4 class="font-bold text-slate-900 mb-2">
+                    Maryland Ensemble Theatre
+                  </h4>
+                </div>
+                <a
+                  href="https://marylandensemble.org/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="inline-flex items-center text-xs font-semibold uppercase tracking-wider text-slate-700 hover:text-indigo-600 transition py-1"
+                >
+                  Visit the Site
+                  <i
+                    class="fa-solid fa-arrow-up-right-from-square ml-1.5 text-[10px]"
+                  ></i>
+                </a>
+              </div>
+            </article>
+
+            <!-- Web Card 6 -->
+            <article
+              class="group bg-white rounded-2xl border border-slate-200/90 overflow-hidden shadow-sm hover:shadow-md transition-all flex flex-col"
+            >
+              <div class="bg-slate-100 overflow-hidden">
+                <img
+                  src="images/brunswick-main-street.png"
+                  alt="Brunswick Main Street Website Preview"
+                  class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500"
+                />
+              </div>
+              <div class="p-6 flex-1 flex flex-col justify-between">
+                <div>
+                  <h4 class="font-bold text-slate-900 mb-2">
+                    Brunswick Main Street
+                  </h4>
+                  <!-- <p class="text-slate-600 text-sm leading-relaxed mb-4">
+                    Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                    Modi illum consequatur voluptas velit deserunt deleniti
+                    cupiditate iste ipsum soluta enim.
+                  </p> -->
+                </div>
+                <a
+                  href="#"
+                  class="inline-flex items-center text-xs font-semibold uppercase tracking-wider text-slate-700 hover:text-indigo-600 transition py-1"
+                >
+                  Visit the Site
+                  <i
+                    class="fa-solid fa-arrow-up-right-from-square ml-1.5 text-[10px]"
+                  ></i>
+                </a>
+              </div>
+            </article>
+          </div>
+        </div>
       </section>
 
-      <!-- Marketing Section -->
-      <section id="marketing">
-        <hgroup>
-          <h2>Digital &amp; Social Media Marketing</h2>
-          <p>
-            A selection of ads and campaigns I’ve worked on across various
-            channels.
+      <!-- Skills Section (Infinite Logo Marquee) -->
+      <section id="skills" class="py-12 sm:py-16 md:py-24">
+        <div class="max-w-2xl mb-8 sm:mb-10">
+          <h2
+            class="text-2xl sm:text-3xl font-bold tracking-tight text-slate-950"
+          >
+            Platforms & Capabilities
+          </h2>
+          <p class="text-base sm:text-lg text-slate-600 mt-2">
+            I've worked in a variety of enterprise and open source marketing and
+            design platforms.
           </p>
-        </hgroup>
+        </div>
 
-        <div class="grid">
-          <div>
-            <a
-              href="ads/ANA_AmTrust Rest Aware Ad Final_WallPaper_1900x1300.jpg"
-              data-fancybox="gallery-marketing"
-              data-caption="AmTrust Rest Aware Ad"
+        <!-- Outer Viewport with Left/Right Gradient Fade Mask -->
+        <div
+          class="relative overflow-hidden py-2 [mask-image:linear-gradient(to_right,transparent,black_8%,black_92%,transparent)]"
+        >
+          <!-- Scrolling Track (Contains 2 identical groups for seamless looping) -->
+          <div
+            class="flex w-max animate-marquee hover:[animation-play-state:paused] motion-reduce:animate-none"
+          >
+            <!-- Group 1 (Primary) -->
+            <div class="flex items-center gap-3 sm:gap-4 pr-3 sm:pr-4">
+              <div
+                class="w-28 sm:w-36 shrink-0 bg-white border border-slate-200/90 rounded-2xl p-3.5 sm:p-4 flex flex-col items-center justify-center gap-2 sm:gap-2.5 text-slate-600 hover:text-indigo-600 hover:border-indigo-200 transition shadow-sm"
+              >
+                <i class="fa-brands fa-wordpress text-2xl sm:text-3xl"></i>
+                <span class="text-xs font-medium text-slate-700"
+                  >WordPress</span
+                >
+              </div>
+              <div
+                class="w-28 sm:w-36 shrink-0 bg-white border border-slate-200/90 rounded-2xl p-3.5 sm:p-4 flex flex-col items-center justify-center gap-2 sm:gap-2.5 text-slate-600 hover:text-indigo-600 hover:border-indigo-200 transition shadow-sm"
+              >
+                <i class="fa-brands fa-elementor text-2xl sm:text-3xl"></i>
+                <span class="text-xs font-medium text-slate-700"
+                  >Elementor</span
+                >
+              </div>
+              <div
+                class="w-28 sm:w-36 shrink-0 bg-white border border-slate-200/90 rounded-2xl p-3.5 sm:p-4 flex flex-col items-center justify-center gap-2 sm:gap-2.5 text-slate-600 hover:text-indigo-600 hover:border-indigo-200 transition shadow-sm"
+              >
+                <i class="fa-brands fa-drupal text-2xl sm:text-3xl"></i>
+                <span class="text-xs font-medium text-slate-700">Drupal</span>
+              </div>
+              <div
+                class="w-28 sm:w-36 shrink-0 bg-white border border-slate-200/90 rounded-2xl p-3.5 sm:p-4 flex flex-col items-center justify-center gap-2 sm:gap-2.5 text-slate-600 hover:text-indigo-600 hover:border-indigo-200 transition shadow-sm"
+              >
+                <i class="fa-brands fa-html5 text-2xl sm:text-3xl"></i>
+                <span class="text-xs font-medium text-slate-700">HTML5</span>
+              </div>
+              <div
+                class="w-28 sm:w-36 shrink-0 bg-white border border-slate-200/90 rounded-2xl p-3.5 sm:p-4 flex flex-col items-center justify-center gap-2 sm:gap-2.5 text-slate-600 hover:text-indigo-600 hover:border-indigo-200 transition shadow-sm"
+              >
+                <i class="fa-brands fa-css3-alt text-2xl sm:text-3xl"></i>
+                <span class="text-xs font-medium text-slate-700">CSS3</span>
+              </div>
+              <div
+                class="w-28 sm:w-36 shrink-0 bg-white border border-slate-200/90 rounded-2xl p-3.5 sm:p-4 flex flex-col items-center justify-center gap-2 sm:gap-2.5 text-slate-600 hover:text-indigo-600 hover:border-indigo-200 transition shadow-sm"
+              >
+                <i class="fa-brands fa-figma text-2xl sm:text-3xl"></i>
+                <span class="text-xs font-medium text-slate-700">Figma</span>
+              </div>
+              <div
+                class="w-28 sm:w-36 shrink-0 bg-white border border-slate-200/90 rounded-2xl p-3.5 sm:p-4 flex flex-col items-center justify-center gap-2 sm:gap-2.5 text-slate-600 hover:text-indigo-600 hover:border-indigo-200 transition shadow-sm"
+              >
+                <i class="fa-brands fa-sketch text-2xl sm:text-3xl"></i>
+                <span class="text-xs font-medium text-slate-700">Sketch</span>
+              </div>
+              <div
+                class="w-28 sm:w-36 shrink-0 bg-white border border-slate-200/90 rounded-2xl p-3.5 sm:p-4 flex flex-col items-center justify-center gap-2 sm:gap-2.5 text-slate-600 hover:text-indigo-600 hover:border-indigo-200 transition shadow-sm"
+              >
+                <i class="fa-brands fa-js text-2xl sm:text-3xl"></i>
+                <span class="text-xs font-medium text-slate-700"
+                  >JavaScript</span
+                >
+              </div>
+              <div
+                class="w-28 sm:w-36 shrink-0 bg-white border border-slate-200/90 rounded-2xl p-3.5 sm:p-4 flex flex-col items-center justify-center gap-2 sm:gap-2.5 text-slate-600 hover:text-indigo-600 hover:border-indigo-200 transition shadow-sm"
+              >
+                <i class="fa-brands fa-bootstrap text-2xl sm:text-3xl"></i>
+                <span class="text-xs font-medium text-slate-700"
+                  >Bootstrap</span
+                >
+              </div>
+              <div
+                class="w-28 sm:w-36 shrink-0 bg-white border border-slate-200/90 rounded-2xl p-3.5 sm:p-4 flex flex-col items-center justify-center gap-2 sm:gap-2.5 text-slate-600 hover:text-indigo-600 hover:border-indigo-200 transition shadow-sm"
+              >
+                <i class="fa-brands fa-hubspot text-2xl sm:text-3xl"></i>
+                <span class="text-xs font-medium text-slate-700">HubSpot</span>
+              </div>
+              <div
+                class="w-28 sm:w-36 shrink-0 bg-white border border-slate-200/90 rounded-2xl p-3.5 sm:p-4 flex flex-col items-center justify-center gap-2 sm:gap-2.5 text-slate-600 hover:text-indigo-600 hover:border-indigo-200 transition shadow-sm"
+              >
+                <i class="fa-brands fa-squarespace text-2xl sm:text-3xl"></i>
+                <span class="text-xs font-medium text-slate-700"
+                  >Squarespace</span
+                >
+              </div>
+              <div
+                class="w-28 sm:w-36 shrink-0 bg-white border border-slate-200/90 rounded-2xl p-3.5 sm:p-4 flex flex-col items-center justify-center gap-2 sm:gap-2.5 text-slate-600 hover:text-indigo-600 hover:border-indigo-200 transition shadow-sm"
+              >
+                <i class="fa-brands fa-joomla text-2xl sm:text-3xl"></i>
+                <span class="text-xs font-medium text-slate-700">Joomla</span>
+              </div>
+            </div>
+
+            <!-- Group 2 (Duplicate for Seamless Loop) -->
+            <div
+              class="flex items-center gap-3 sm:gap-4 pr-3 sm:pr-4"
+              aria-hidden="true"
             >
-              <img
-                src="ads/ANA_AmTrust Rest Aware Ad Final_WallPaper_1900x1300.jpg"
-                alt="AmTrust Rest Aware Ad"
-              />
-            </a>
+              <div
+                class="w-28 sm:w-36 shrink-0 bg-white border border-slate-200/90 rounded-2xl p-3.5 sm:p-4 flex flex-col items-center justify-center gap-2 sm:gap-2.5 text-slate-600 hover:text-indigo-600 hover:border-indigo-200 transition shadow-sm"
+              >
+                <i class="fa-brands fa-wordpress text-2xl sm:text-3xl"></i>
+                <span class="text-xs font-medium text-slate-700"
+                  >WordPress</span
+                >
+              </div>
+              <div
+                class="w-28 sm:w-36 shrink-0 bg-white border border-slate-200/90 rounded-2xl p-3.5 sm:p-4 flex flex-col items-center justify-center gap-2 sm:gap-2.5 text-slate-600 hover:text-indigo-600 hover:border-indigo-200 transition shadow-sm"
+              >
+                <i class="fa-brands fa-elementor text-2xl sm:text-3xl"></i>
+                <span class="text-xs font-medium text-slate-700"
+                  >Elementor</span
+                >
+              </div>
+              <div
+                class="w-28 sm:w-36 shrink-0 bg-white border border-slate-200/90 rounded-2xl p-3.5 sm:p-4 flex flex-col items-center justify-center gap-2 sm:gap-2.5 text-slate-600 hover:text-indigo-600 hover:border-indigo-200 transition shadow-sm"
+              >
+                <i class="fa-brands fa-drupal text-2xl sm:text-3xl"></i>
+                <span class="text-xs font-medium text-slate-700">Drupal</span>
+              </div>
+              <div
+                class="w-28 sm:w-36 shrink-0 bg-white border border-slate-200/90 rounded-2xl p-3.5 sm:p-4 flex flex-col items-center justify-center gap-2 sm:gap-2.5 text-slate-600 hover:text-indigo-600 hover:border-indigo-200 transition shadow-sm"
+              >
+                <i class="fa-brands fa-html5 text-2xl sm:text-3xl"></i>
+                <span class="text-xs font-medium text-slate-700">HTML5</span>
+              </div>
+              <div
+                class="w-28 sm:w-36 shrink-0 bg-white border border-slate-200/90 rounded-2xl p-3.5 sm:p-4 flex flex-col items-center justify-center gap-2 sm:gap-2.5 text-slate-600 hover:text-indigo-600 hover:border-indigo-200 transition shadow-sm"
+              >
+                <i class="fa-brands fa-css3-alt text-2xl sm:text-3xl"></i>
+                <span class="text-xs font-medium text-slate-700">CSS3</span>
+              </div>
+              <div
+                class="w-28 sm:w-36 shrink-0 bg-white border border-slate-200/90 rounded-2xl p-3.5 sm:p-4 flex flex-col items-center justify-center gap-2 sm:gap-2.5 text-slate-600 hover:text-indigo-600 hover:border-indigo-200 transition shadow-sm"
+              >
+                <i class="fa-brands fa-figma text-2xl sm:text-3xl"></i>
+                <span class="text-xs font-medium text-slate-700">Figma</span>
+              </div>
+              <div
+                class="w-28 sm:w-36 shrink-0 bg-white border border-slate-200/90 rounded-2xl p-3.5 sm:p-4 flex flex-col items-center justify-center gap-2 sm:gap-2.5 text-slate-600 hover:text-indigo-600 hover:border-indigo-200 transition shadow-sm"
+              >
+                <i class="fa-brands fa-sketch text-2xl sm:text-3xl"></i>
+                <span class="text-xs font-medium text-slate-700">Sketch</span>
+              </div>
+              <div
+                class="w-28 sm:w-36 shrink-0 bg-white border border-slate-200/90 rounded-2xl p-3.5 sm:p-4 flex flex-col items-center justify-center gap-2 sm:gap-2.5 text-slate-600 hover:text-indigo-600 hover:border-indigo-200 transition shadow-sm"
+              >
+                <i class="fa-brands fa-js text-2xl sm:text-3xl"></i>
+                <span class="text-xs font-medium text-slate-700"
+                  >JavaScript</span
+                >
+              </div>
+              <div
+                class="w-28 sm:w-36 shrink-0 bg-white border border-slate-200/90 rounded-2xl p-3.5 sm:p-4 flex flex-col items-center justify-center gap-2 sm:gap-2.5 text-slate-600 hover:text-indigo-600 hover:border-indigo-200 transition shadow-sm"
+              >
+                <i class="fa-brands fa-bootstrap text-2xl sm:text-3xl"></i>
+                <span class="text-xs font-medium text-slate-700"
+                  >Bootstrap</span
+                >
+              </div>
+              <div
+                class="w-28 sm:w-36 shrink-0 bg-white border border-slate-200/90 rounded-2xl p-3.5 sm:p-4 flex flex-col items-center justify-center gap-2 sm:gap-2.5 text-slate-600 hover:text-indigo-600 hover:border-indigo-200 transition shadow-sm"
+              >
+                <i class="fa-brands fa-hubspot text-2xl sm:text-3xl"></i>
+                <span class="text-xs font-medium text-slate-700">HubSpot</span>
+              </div>
+              <div
+                class="w-28 sm:w-36 shrink-0 bg-white border border-slate-200/90 rounded-2xl p-3.5 sm:p-4 flex flex-col items-center justify-center gap-2 sm:gap-2.5 text-slate-600 hover:text-indigo-600 hover:border-indigo-200 transition shadow-sm"
+              >
+                <i class="fa-brands fa-squarespace text-2xl sm:text-3xl"></i>
+                <span class="text-xs font-medium text-slate-700"
+                  >Squarespace</span
+                >
+              </div>
+              <div
+                class="w-28 sm:w-36 shrink-0 bg-white border border-slate-200/90 rounded-2xl p-3.5 sm:p-4 flex flex-col items-center justify-center gap-2 sm:gap-2.5 text-slate-600 hover:text-indigo-600 hover:border-indigo-200 transition shadow-sm"
+              >
+                <i class="fa-brands fa-joomla text-2xl sm:text-3xl"></i>
+                <span class="text-xs font-medium text-slate-700">Joomla</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- About Section -->
+      <section
+        id="about"
+        class="py-12 sm:py-16 md:py-24 space-y-8 sm:space-y-10"
+      >
+        <div class="max-w-3xl space-y-4 sm:space-y-5">
+          <h2
+            class="text-2xl sm:text-3xl font-bold tracking-tight text-slate-950"
+          >
+            About
+          </h2>
+          <p
+            class="text-base sm:text-lg md:text-xl text-slate-700 leading-relaxed"
+          >
+            I started my creative life as a musician and an artist. I've been
+            lucky enough to play and produce some of that material over the
+            years and I still do.
+          </p>
+        </div>
+
+        <!-- 3-Square Photo Grid (Homogeneous border & shadow-sm) -->
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 sm:gap-6">
+          <figure
+            class="group relative aspect-square rounded-2xl overflow-hidden bg-slate-100 border border-slate-200/90 shadow-sm"
+          >
+            <img
+              src="images/IMG_1984.JPG"
+              alt="AJ playing live music"
+              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+            />
+          </figure>
+
+          <figure
+            class="group relative aspect-square rounded-2xl overflow-hidden bg-slate-100 border border-slate-200/90 shadow-sm"
+          >
+            <img
+              src="images/joe-jack-in-studio.jpg"
+              alt="Studio recording and production"
+              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+            />
+          </figure>
+
+          <figure
+            class="group relative aspect-square rounded-2xl overflow-hidden bg-slate-100 border border-slate-200/90 shadow-sm"
+          >
+            <img
+              src="images/smartmockups_l4wzkfnp.jpg"
+              alt="Original artwork and creative work"
+              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+            />
+          </figure>
+        </div>
+      </section>
+
+      <!-- Contact Section -->
+      <section id="contact" class="py-12 sm:py-16 md:py-24">
+        <div
+          class="bg-white border border-slate-200/90 rounded-2xl p-6 sm:p-8 md:p-12 shadow-sm"
+        >
+          <div class="max-w-xl mb-6 sm:mb-8">
+            <h2
+              class="text-2xl sm:text-3xl font-bold tracking-tight text-slate-950 mb-3"
+            >
+              Contact Me
+            </h2>
+            <p class="text-base sm:text-lg text-slate-600 leading-relaxed">
+              Have a project in mind, a role to discuss, or just want to say
+              hello? Send me an email directly or connect with me on LinkedIn.
+            </p>
           </div>
 
-          <div>
+          <div
+            class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 sm:gap-4"
+          >
+            <!-- Primary Email Action (Assembled via JS to block scrapers) -->
             <a
-              href="ads/AFS_ScoutsOfAmerica_2020_Ad_v4.jpg"
-              data-fancybox="gallery-marketing"
-              data-caption="Scouts of America Ad"
+              href="#contact"
+              id="email-link"
+              data-user="andrewjacobs"
+              data-domain="me.com"
+              class="w-full sm:w-auto inline-flex items-center justify-center px-6 py-3.5 rounded-full bg-slate-900 text-white font-medium text-sm hover:bg-indigo-600 transition-colors shadow-sm"
             >
-              <img
-                src="ads/AFS_ScoutsOfAmerica_2020_Ad_v4.jpg"
-                alt="Scouts of America Ad"
-              />
+              <i class="fa-regular fa-envelope mr-2"></i>
+              <span id="email-text">Email Me</span>
             </a>
-          </div>
 
-          <div>
-            <a
-              href="ads/ANA_Build it Ad_Agents_1080X1080_social.jpg"
-              data-fancybox="gallery-marketing"
-              data-caption="Build It Ad - Agents"
+            <!-- 1-Click Copy Button (Great for Gmail/Webmail users) -->
+            <button
+              type="button"
+              id="copy-email-btn"
+              class="w-full sm:w-auto inline-flex items-center justify-center px-6 py-3.5 rounded-full bg-white text-slate-700 border border-slate-200/90 font-medium text-sm hover:bg-slate-100 transition-colors shadow-sm"
             >
-              <img
-                src="ads/ANA_Build it Ad_Agents_1080X1080_social.jpg"
-                alt="Build It Ad - Agents"
-              />
-            </a>
-          </div>
-
-          <div>
-            <a
-              href="ads/AFS_RMHC_2020_FullPage_Ad_Final.jpg"
-              data-fancybox="gallery-marketing"
-              data-caption="RMHC Full Page Ad"
-            >
-              <img
-                src="ads/AFS_RMHC_2020_FullPage_Ad_Final.jpg"
-                alt="RMHC Full Page Ad"
-              />
-            </a>
-          </div>
-
-          <div>
-            <a
-              href="ads/ANA_Buid-It-Ad_1080X1080.jpg"
-              data-fancybox="gallery-marketing"
-              data-caption="Build-It Ad"
-            >
-              <img src="ads/ANA_Buid-It-Ad_1080X1080.jpg" alt="Build-It Ad" />
-            </a>
-          </div>
-
-          <div>
-            <a
-              href="ads/ANA_Buid-It-Ad_1200X628.jpg"
-              data-fancybox="gallery-marketing"
-              data-caption="Build-It Ad (Landscape)"
-            >
-              <img
-                src="ads/ANA_Buid-It-Ad_1200X628.jpg"
-                alt="Build-It Ad Landscape"
-              />
-            </a>
-          </div>
-
-          <div>
-            <a
-              href="ads/ANA_Social SBIOB Ad_1080X1080_1.jpg"
-              data-fancybox="gallery-marketing"
-              data-caption="Social SBIOB Ad"
-            >
-              <img
-                src="ads/ANA_Social SBIOB Ad_1080X1080_1.jpg"
-                alt="Social SBIOB Ad"
-              />
-            </a>
-          </div>
-
-          <div>
-            <a
-              href="ads/ANA_Agents-Love-AmTrust-Ad_1200X628.jpg"
-              data-fancybox="gallery-marketing"
-              data-caption="Agents Love AmTrust Ad"
-            >
-              <img
-                src="ads/ANA_Agents-Love-AmTrust-Ad_1200X628.jpg"
-                alt="Agents Love AmTrust Ad"
-              />
-            </a>
-          </div>
-
-          <div>
-            <a
-              href="ads/ANA_Become-An-Agent-Ad_1200X628.jpg"
-              data-fancybox="gallery-marketing"
-              data-caption="Become an Agent Ad"
-            >
-              <img
-                src="ads/ANA_Become-An-Agent-Ad_1200X628.jpg"
-                alt="Become an Agent Ad"
-              />
-            </a>
-          </div>
-
-          <div>
-            <a
-              href="ads/Cyber Ad_vss copy.jpg"
-              data-fancybox="gallery-marketing"
-              data-caption="Cyber Ad"
-            >
-              <img src="ads/Cyber Ad_vss copy.jpg" alt="Cyber Ad" />
-            </a>
-          </div>
-
-          <div>
-            <a
-              href="ads/a5.jpg"
-              data-fancybox="gallery-marketing"
-              data-caption="Ad 5"
-            >
-              <img src="ads/a5.jpg" alt="Ad 5" />
-            </a>
-          </div>
-
-          <div>
-            <a
-              href="ads/ANA_WC-Channel-Ads_1080X1080.jpg"
-              data-fancybox="gallery-marketing"
-              data-caption="WC Channel Ad"
-            >
-              <img
-                src="ads/ANA_WC-Channel-Ads_1080X1080.jpg"
-                alt="WC Channel Ad"
-              />
-            </a>
-          </div>
-
-          <div>
-            <a
-              href="ads/ANA_Nonprofit-2021-Ad_300X600.jpg"
-              data-fancybox="gallery-marketing"
-              data-caption="Nonprofit Ad"
-            >
-              <img
-                src="ads/ANA_Nonprofit-2021-Ad_300X600.jpg"
-                alt="Nonprofit Ad"
-              />
-            </a>
-          </div>
-
-          <div>
-            <a
-              href="ads/ANA_Warranty-Report-Ad_1200X628.jpg"
-              data-fancybox="gallery-marketing"
-              data-caption="Warranty Report Ad"
-            >
-              <img
-                src="ads/ANA_Warranty-Report-Ad_1200X628.jpg"
-                alt="Warranty Report Ad"
-              />
-            </a>
-          </div>
-
-          <div>
-            <a
-              href="ads/Opioid-AD-1200x628.jpg"
-              data-fancybox="gallery-marketing"
-              data-caption="Opioid Awareness Ad"
-            >
-              <img src="ads/Opioid-AD-1200x628.jpg" alt="Opioid Awareness Ad" />
-            </a>
-          </div>
-
-          <div>
-            <a
-              href="ads/ANA_Car-Wrap-Awareness_1080X1080.jpg"
-              data-fancybox="gallery-marketing"
-              data-caption="Car Wrap Awareness"
-            >
-              <img
-                src="ads/ANA_Car-Wrap-Awareness_1080X1080.jpg"
-                alt="Car Wrap Awareness"
-              />
-            </a>
-          </div>
-
-          <div>
-            <a
-              href="ads/ANA_AmTrust AO Mobile Ad_1200X628.jpg"
-              data-fancybox="gallery-marketing"
-              data-caption="AmTrust AO Mobile Ad"
-            >
-              <img
-                src="ads/ANA_AmTrust AO Mobile Ad_1200X628.jpg"
-                alt="AmTrust AO Mobile Ad"
-              />
-            </a>
-          </div>
-
-          <div>
-            <a
-              href="ads/a4.jpg"
-              data-fancybox="gallery-marketing"
-              data-caption="Ad 4"
-            >
-              <img src="ads/a4.jpg" alt="Ad 4" />
-            </a>
-          </div>
-
-          <div>
-            <a
-              href="ads/State-Ad_PA_D_v3.jpg"
-              data-fancybox="gallery-marketing"
-              data-caption="State Ad"
-            >
-              <img src="ads/State-Ad_PA_D_v3.jpg" alt="State Ad" />
-            </a>
-          </div>
-
-          <div>
-            <a
-              href="ads/c.jpg"
-              data-fancybox="gallery-marketing"
-              data-caption="Ad C"
-            >
-              <img src="ads/c.jpg" alt="Ad C" />
-            </a>
+              <i class="fa-regular fa-copy mr-2 text-slate-400"></i>
+              <span id="copy-text">Copy Address</span>
+            </button>
           </div>
         </div>
       </section>
     </main>
 
-    <!-- Contact Section -->
-    <section id="contact" class="container">
-      <article>
-        <h2>Get in Touch</h2>
-        <p>I'd love to hear from you! Reach out via email:</p>
-        <span
-          class="email"
-          data-tooltip="Email me!"
-          data-placement="right"
-        ></span>
-      </article>
-    </section>
-
     <!-- Footer -->
-    <footer class="container">
-      <p>
-        Made with
-        <a href="https://picocss.com/" target="_blank" rel="noopener noreferrer"
-          >Pico CSS✨</a
-        >
-      </p>
+    <footer class="border-t border-slate-200/80 py-8 sm:py-10 mt-4 sm:mt-8">
+      <div
+        class="max-w-5xl mx-auto px-5 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-sm text-slate-500 text-center sm:text-left"
+      >
+        <p>© Andrew Jacobs. All rights reserved.</p>
+        <div class="flex items-center gap-4">
+          <a
+            href="https://www.linkedin.com/in/andrew-jacobs-nyc/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="hover:text-slate-900 transition"
+          >
+            LinkedIn
+          </a>
+          <span>·</span>
+          <a href="#hero" class="hover:text-slate-900 transition">
+            Back to top ↑
+          </a>
+        </div>
+      </div>
     </footer>
-    <section></section>
 
-    <!-- Scripts -->
     <script>
-      var part1 = "andrewjacobs";
-      var part2 = "me";
-      var part3 = "com";
+      const emailLink = document.getElementById("email-link");
+      const emailText = document.getElementById("email-text");
+      const copyBtn = document.getElementById("copy-email-btn");
+      const copyText = document.getElementById("copy-text");
 
-      document.querySelectorAll(".email").forEach((emailElement) => {
-        emailElement.innerHTML = `<a href="mailto:${part1}@${part2}.${part3}">${part1}@${part2}.${part3}</a>`;
+      const user = emailLink.dataset.user;
+      const domain = emailLink.dataset.domain;
+      const fullEmail = `${user}@${domain}`;
+
+      // Hydrate the mailto link & visible text for real browsers
+      emailLink.href = `mailto:${fullEmail}?subject=Portfolio%20Inquiry`;
+      emailText.textContent = fullEmail;
+
+      // One-click copy with visual feedback
+      copyBtn.addEventListener("click", () => {
+        navigator.clipboard.writeText(fullEmail);
+        copyText.textContent = "Copied!";
+        setTimeout(() => {
+          copyText.textContent = "Copy Address";
+        }, 2000);
       });
+
+      // Smooth Hero Screen Crossfade
+      const slides = document.querySelectorAll(".hero-slide");
+      let currentSlide = 0;
+      if (slides.length > 1) {
+        setInterval(() => {
+          slides[currentSlide].classList.replace("opacity-100", "opacity-0");
+          currentSlide = (currentSlide + 1) % slides.length;
+          slides[currentSlide].classList.replace("opacity-0", "opacity-100");
+        }, 3500);
+      }
     </script>
-    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/fancybox/3.5.7/jquery.fancybox.min.js"></script>
   </body>
 </html>
